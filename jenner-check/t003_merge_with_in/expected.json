@@ -1,0 +1,26 @@
+{
+    "_captured_at": "2026-05-11T16:45:04Z",
+    "_captured_run_id": "r_019e17ecc2aa7c808a9eadbc001bb5a3",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: DATA Profile",
+        "NOTE: DATA Exam",
+        "NOTE: PROC SORT data=Profile",
+        "NOTE: PROC SORT data=Exam"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "output_contains": [
+        "Students in only one of Profile/Exam",
+        "SID0008",
+        "SID0009"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

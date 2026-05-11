@@ -1,0 +1,8 @@
+{
+    "bundle": "t007_proc_transpose",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set10.sas",
+    "source_blob_sha": "b001ee1d0ee1b2915c11e19c55dcdadc91b97d87",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 10 Question 1 — flight prices reshaped from long form to wide form via PROC TRANSPOSE with ID=airline + BY=from,to. Original DATA step + SORT + TRANSPOSE preserved; left out the downstream min_price step from Q1 (which mixes a multi-word column name in the min(...) list and is a separate question to itself)."
+}

@@ -1,0 +1,8 @@
+{
+    "bundle": "t001_nested_do_loops",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set1 .sas",
+    "source_blob_sha": "e3d0a53cc422ad1536a58e598965c45f0aabcc6c",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 1 Question 1 — nested DO loops produce 60 observations. Added explicit PROC PRINT + PROC MEANS to surface the iteration counter and confirm the count."
+}

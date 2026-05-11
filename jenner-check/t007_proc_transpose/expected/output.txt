@@ -1,0 +1,20 @@
+                                Flight prices (long form: one row per airline per route)                                
+
+  Obs     FROM         TO           AIRLINE  PRICE
+    1  Toronto  New York   Air_Canada          600
+    2  Toronto  New York   American_Airline    400
+    3  Toronto  New York   Virgin_Airline      700
+    4  Toronto  Calgary    Air_Canada          550
+    5  Toronto  Calgary    American_Airline    750
+    6  Toronto  Calgary    Air_Transat         600
+    7  Toronto  Hong Kong  Air_Canada         1950
+    8  Toronto  Hong Kong  Cathay_Pacific     1850
+    9  Toronto  Hong Kong  Hainan_Airline     1600
+
+                                  Wide form via PROC TRANSPOSE: one column per airline                                  
+
+  Obs     FROM         TO  _NAME_  AIR_CANADA  AMERICAN_AIRLINE  AIR_TRANSAT  CATHAY_PACIFIC  HAINAN_AIRLINE  VIRGIN_AIRLINE
+    1  Toronto  Calgary    Price          550               750          600
+    2  Toronto  Hong Kong  Price         1950                                           1850            1600
+    3  Toronto  New York   Price          600               400                                                          700
+

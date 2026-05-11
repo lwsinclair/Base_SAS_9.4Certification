@@ -1,0 +1,8 @@
+{
+    "bundle": "t005_dollar_format",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set6.sas",
+    "source_blob_sha": "fa12b227f1b3da8a039cb7c80a186ed4897337d3",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 6 Questions 3 + 4 combined — computed salary using Base + OTHours x Rate plus a sum() across daily store sales that tolerates missings. Added FORMAT statement to render currency in PROC PRINT/MEANS; DATALINES + INPUT + arithmetic + sum() of statement preserved verbatim."
+}

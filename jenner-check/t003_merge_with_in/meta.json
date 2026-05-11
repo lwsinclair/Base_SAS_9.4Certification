@@ -1,0 +1,8 @@
+{
+    "bundle": "t003_merge_with_in",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set2.sas",
+    "source_blob_sha": "03d30536d2b7f9bef6544a8f0bbb644c6a0aa114",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 2 Question 4 — MERGE BY with IN= flags, XOR filter (records in only one of Profile/Exam). Removed inline FILE/PUT statements that wrote to a hardcoded /home/u60674716 path (irrelevant to the question being illustrated); DATA, MERGE and IF logic preserved."
+}

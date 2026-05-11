@@ -1,0 +1,42 @@
+                                  Salesrange classification (substituted inline data)                                   
+
+  Obs   SALESCAT     PRODUCT   SALES
+    1  class_A    Sneaker      75000
+    2  class_A    Sandal       98000
+    3  class_AA   Boot        150000
+    4  class_AA   Slipper     180000
+    5  class_AAA  Sport_Shoe  220000
+    6  class_A    Slipper      90000
+    7  class_AAA  Boot        250000
+    8  class_AA   Sandal      135000
+    9  class_AA   Boot        175000
+   10  class_AA   Sneaker     125000
+   11  class_AAA  Sport_Shoe  310000
+   12  class_A    Slipper      55000
+   13  class_AA   Sandal      165000
+   14  class_AA   Boot        185000
+   15  class_AA   Sneaker     195000
+
+                                            How many rows per salescat tier?                                            
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+SALESCAT     Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+class_A              4     26.67            4        26.67
+class_AA             8     53.33           12        80.00
+class_AAA            3     20.00           15       100.00
+                                    Sales statistics by tier (mean per CLASS group)                                     
+
+                                                  The MEANS Procedure                                                   
+
+                                               Analysis Variable : SALES                                                
+
+        SALESCAT           N Obs            Mean         Minimum         Maximum
+        ------------------------------------------------------------------------
+        class_A                4   79500.0000000   55000.0000000   98000.0000000
+        class_AA               8  163750.0000000  125000.0000000  195000.0000000
+        class_AAA              3  260000.0000000  220000.0000000  310000.0000000
+        ------------------------------------------------------------------------
+

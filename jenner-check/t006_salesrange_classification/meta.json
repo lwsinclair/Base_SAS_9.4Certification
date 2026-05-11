@@ -1,0 +1,8 @@
+{
+    "bundle": "t006_salesrange_classification",
+    "source_file": "Base_SAS_PractiseQuestions/Project_Practise_Ques.sas",
+    "source_blob_sha": "7ad50e63405d5f97d19649d0407c3a0eb75fa10f",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Project 1 — three-tier sales classification via IF/ELSE-IF on a numeric column, then PROC FREQ + PROC MEANS CLASS=. Original reads sashelp.shoes which is not in Jenner's library set, so substituted a 15-row inline DATALINES sample with Product + Sales columns. Classification logic, FREQ + MEANS statements unchanged from the source."
+}

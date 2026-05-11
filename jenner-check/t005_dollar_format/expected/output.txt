@@ -1,0 +1,34 @@
+                                    Computed employee salary (Base + OTHours x Rate)                                    
+
+  Obs  EMPLOYEEID    BASE  OTHOURS  RATE  EMP_SAL
+    1  ID0001      $6,300        4    40   $6,460
+    2  ID0002      $4,500        8    35   $4,780
+    3  ID0003      $8,800        5    45   $9,025
+    4  ID0004      $8,900        4    60   $9,140
+    5  ID0005      $5,600        3    55   $5,765
+    6  ID0006      $6,000        9    45   $6,405
+    7  ID0007      $7,600        2    35   $7,670
+
+                                           Salary statistics across the team                                            
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean        Minimum        Maximum            Sum
+ ------------------------------------------------------------------------------
+ EMP_SAL         7         $7,035         $4,780         $9,140         $49,245
+ BASE            7         $6,814         $4,500         $8,900         $47,700
+ OTHOURS         7      5.0000000      2.0000000      9.0000000      35.0000000
+ RATE            7     45.0000000     35.0000000     60.0000000     315.0000000
+ ------------------------------------------------------------------------------
+
+                                Weekly sales totals — sum() handles missing daily values                                
+
+  Obs  STOREID   MON   TUE   WED   THR   FRI  TOTAL_SALES
+    1  STR001    890   750   760   950  1150         4500
+    2  STR002    650   450   520   760   970         3350
+    3  STR003   1420  1250  1300  1425  1890         7285
+    4  STR004    830         710   810  1040         3390
+    5  STR005    760   550   780   980  1230         4300
+    6  STR006    430   530   560         970         2490
+    7  STR007   1010   980         890  1230         4110
+

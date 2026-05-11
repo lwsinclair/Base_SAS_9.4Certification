@@ -1,0 +1,8 @@
+{
+    "bundle": "t002_indexc_substr",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set7.sas",
+    "source_blob_sha": "938e6dc379dcb78839024c05e4db7a3ad691f429",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 7 Question 1 — uses INDEXC + SUBSTR to find and extract a numeric exam result from free-text comments. Adapted only by adding PROC PRINT to surface the result; logic and DATALINES are unchanged from the source."
+}

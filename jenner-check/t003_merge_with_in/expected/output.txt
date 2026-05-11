@@ -1,0 +1,6 @@
+                                Students in only one of Profile/Exam (XOR via IN= flags)                                
+
+  Obs  STUDENT  GENDER         GRADE        RESULT
+    1  SID0008  M                  6
+    2  SID0009                                  70
+

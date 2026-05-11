@@ -1,0 +1,26 @@
+{
+    "_captured_at": "2026-05-11T16:45:42Z",
+    "_captured_run_id": "r_019e17ecd2a07c22a37ddbf6acb8bb03",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: DATA Accounting",
+        "NOTE: Wrote Accounting (7 rows",
+        "NOTE: PROC MEANS",
+        "NOTE: DATA Sales"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "output_contains": [
+        "Computed employee salary",
+        "$6,300",
+        "Weekly sales totals"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

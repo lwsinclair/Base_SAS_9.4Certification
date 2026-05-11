@@ -1,0 +1,25 @@
+{
+    "_captured_at": "2026-05-11T16:45:42Z",
+    "_captured_run_id": "r_019e17ecc5507b828cffc6d0fc05353c",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: DATA Demo",
+        "NOTE: PROC PRINT data=Demo",
+        "NOTE: PROC FREQ"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "output_contains": [
+        "Applicant demographics",
+        "The FREQ Procedure",
+        "Table of RACE by GENDER"
+    ],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

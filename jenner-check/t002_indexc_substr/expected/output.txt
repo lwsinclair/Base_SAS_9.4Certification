@@ -1,0 +1,14 @@
+                                       Extracted exam result via INDEXC + SUBSTR                                        
+
+  Obs                          COMMENT  IND  RESULT
+    1  Mary's exam result is 89          23  89
+    2  Jonathan's exam result is 77      27  77
+    3  Ann's exam result is 97           22  97
+    4  Christopher's exam result is 68   30  68
+    5  Peter's exam result is 90         24  90
+    6  Jeev's exam result is 55          23  55
+    7  Tina's exam result is 86          23  86
+    8  Porter's exam result is 91        25  91
+    9  MaryAnn's exam result is 69       26  69
+   10  Tim's exam result is 72           22  72
+

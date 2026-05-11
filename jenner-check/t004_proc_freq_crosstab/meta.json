@@ -1,0 +1,8 @@
+{
+    "bundle": "t004_proc_freq_crosstab",
+    "source_file": "Base_SAS_PractiseQuestions/BASE_SAS_Practise_Set6.sas",
+    "source_blob_sha": "fa12b227f1b3da8a039cb7c80a186ed4897337d3",
+    "source_commit": "a7215a82760f9bd25069f3d56589618296e6653e",
+    "tier": "real_data",
+    "notes": "Set 6 Question 1 — Demographic applicant data via LENGTH + INPUT + DATALINES, then PROC FREQ for marginal and joint Race x Gender frequencies. Extended the DATALINES from 5 to 10 rows so the crosstab cells are non-trivial; PROC FREQ tables specification unchanged."
+}
